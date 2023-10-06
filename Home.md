@@ -11,7 +11,6 @@ Why do we use a GitHub repository? Maybe you don't know this, but GitHub is usef
 5. Deployment
 6. Learning Resources 
 
-
 Navigating the Wiki:
 You can navigate the sections of this Wiki by using the sidebar located on the right-hand side of this web page (see example screenshot below). Click on a section heading to navigate to the topic.
 
